@@ -1,0 +1,249 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9eef5;
+    color: #17243b;
+}
+
+.header {
+    background: linear-gradient(135deg, #101c35, #183d68);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 5px solid #d4a843;
+}
+
+.logo {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+.header p {
+    margin-top: 8px;
+    color: #cbd8e9;
+}
+
+.tanggal-header {
+    margin-top: 15px;
+    color: #e9c66f;
+    font-weight: bold;
+}
+
+main {
+    width: 94%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.panel {
+    background: white;
+    padding: 23px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #17243b12;
+}
+
+.panel h2 {
+    text-align: center;
+    color: #183d68;
+    margin-bottom: 22px;
+    font-size: 21px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #354966;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    background: #f8fafd;
+    color: #17243b;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2469a8;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-simpan {
+    background: #183d68;
+    color: white;
+    margin-top: 7px;
+}
+
+.btn-simpan:hover {
+    background: #245b94;
+}
+
+.btn-undo {
+    background: #e8bd57;
+    color: #17243b;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #183d68;
+    color: white;
+    padding: 14px 10px;
+    font-size: 13px;
+}
+
+td {
+    text-align: center;
+    padding: 13px 10px;
+    border-bottom: 1px solid #e6ebf1;
+    font-size: 13px;
+}
+
+tr:hover {
+    background: #f3f7fc;
+}
+
+.jenis-masuk {
+    color: #13834b;
+    font-weight: bold;
+}
+
+.jenis-keluar {
+    color: #d04444;
+    font-weight: bold;
+}
+
+.btn-hapus {
+    background: #d94a4a;
+    color: white;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.rekap {
+    background: #fff;
+}
+
+.rekap-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.rekap-item strong {
+    font-size: 17px;
+}
+
+.masuk {
+    background: #e4f6ec;
+    color: #13834b;
+}
+
+.keluar {
+    background: #fdeaea;
+    color: #c83c3c;
+}
+
+.saldo {
+    background: #e7effb;
+    color: #183d68;
+    border-left: 5px solid #d4a843;
+}
+
+.reset {
+    text-align: center;
+}
+
+.reset p {
+    color: #777;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.btn-reset {
+    background: #b93636;
+    color: white;
+    width: 100%;
+}
+
+.btn-reset:hover {
+    background: #922828;
+}
+
+footer {
+    background: #101c35;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+footer small {
+    display: block;
+    margin-top: 7px;
+    color: #b8c7d9;
+}
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+    .rekap-item {
+        font-size: 13px;
+    }
+
+    .rekap-item strong {
+        font-size: 14px;
+    }
+}
