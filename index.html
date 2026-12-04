@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAS OSIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🏛️</div>
+        <h1>KAS OSIS</h1>
+        <p>Sistem Pencatatan Keuangan OSIS</p>
+        <div class="tanggal-header" id="tanggalHariIni"></div>
+    </header>
+
+    <main>
+
+        <section class="panel">
+            <h2>➕ Uang Masuk / Keluar</h2>
+
+            <form id="formKas">
+
+                <label>Hari / Tanggal</label>
+                <input type="date" id="tanggal" required>
+
+                <label>Nominal (Rp)</label>
+                <input type="number" id="nominal"
+                    placeholder="Masukkan nominal uang"
+                    min="1" required>
+
+                <label>Jenis Transaksi</label>
+                <select id="jenis" required>
+                    <option value="masuk">💰 Uang Masuk</option>
+                    <option value="keluar">💸 Uang Keluar</option>
+                </select>
+
+                <label>Keterangan</label>
+                <textarea id="keterangan"
+                    placeholder="Contoh: kas harian, membeli perlengkapan OSIS"
+                    required></textarea>
+
+                <button type="submit" class="btn-simpan">
+                    SIMPAN TRANSAKSI
+                </button>
+
+                <button type="button" id="btnUndo" class="btn-undo">
+                    ↩ Batalkan Input Terakhir
+                </button>
+
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>📋 History Kas</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Tanggal</th>
+                            <th>Jenis</th>
+                            <th>Nominal</th>
+                            <th>Keterangan</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyKas">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel rekap">
+            <h2>📊 Rekap Keuangan</h2>
+
+            <div class="rekap-item masuk">
+                <span>💰 Total Masuk</span>
+                <strong id="totalMasuk">Rp 0</strong>
+            </div>
+
+            <div class="rekap-item keluar">
+                <span>💸 Total Keluar</span>
+                <strong id="totalKeluar">Rp 0</strong>
+            </div>
+
+            <div class="rekap-item saldo">
+                <span>💎 Saldo Akhir</span>
+                <strong id="saldo">Rp 0</strong>
+            </div>
+        </section>
+
+        <section class="panel reset">
+            <h2>⚠️ Reset Data Kas</h2>
+            <p>Hapus seluruh riwayat transaksi kas OSIS.</p>
+            <button id="btnReset" class="btn-reset">
+                RESET SEMUA DATA
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 KAS OSIS</p>
+        <small>Administrasi Keuangan Organisasi Siswa</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
